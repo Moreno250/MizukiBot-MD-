@@ -146,27 +146,12 @@ const muted = JSON.parse(fs.readFileSync('./arquivos/usuarios/muted.json'))
 //\\
 
 // PEGAR LINK DA IMAGEM
+// sobe pela OrbitalApis e devolve o link (antes: https://uploads.zero-two-apis.store/)
 function upload(midia) {
-  return new Promise(async (resolve, reject) => {
-    try {
-      let { ext } = await fromBuffer(midia);
-      let form = new FormData();
-      form.append('reqtype', 'fileupload');
-      form.append('fileToUpload', midia, 'tmp.' + ext);
-
-      await fetch('https://uploads.zero-two-apis.store/', {
-        method: 'POST',
-        body: form
-      })
-      .then(response => response.text())
-      .then(link => {
-        resolve(link.trim());
-      })
-      .catch(erro => reject(erro));
-    } catch (erro) {
-      return console.log(erro);
-    }
-  });
+  return (async () => {
+    let { ext } = (await fromBuffer(midia)) || { ext: 'bin' };
+    return require('./arquivos/orbital.js').orbUpload(midia, 'tmp.' + ext);
+  })();
 }
 
 // DELETAR ARQUIVO..

@@ -20,7 +20,7 @@
     "sistemGold": false,
     "visuUnica": false,
     "registrarFIGUS": false,
-    "soadm": false,
+    "soadm": true,
     "rg_aluguel": false,
     "listanegra": [
       "5521996326051",
@@ -36,12 +36,7 @@
       "216767586693363@lid",
       "154051970859216@lid",
       "264755390459911@lid",
-      "134664941502664@lid",
-      "5511965043453",
-      "56959413415",
-      "558386322504",
-      "5511951685410",
-      "553189479823"
+      "134664941502664@lid"
     ],
     "advertir": [
       null,
@@ -57,16 +52,7 @@
       "264755390459911@lid",
       "134664941502664@lid",
       null,
-      "40601030537454@lid",
-      "176686918283320@lid",
-      "176686918283320@lid",
-      "120045225136248@lid",
-      null,
-      null,
-      "134664941502664@lid",
-      "43684162711698@lid",
-      "75618049880168@lid",
-      "75618049880168@lid"
+      "40601030537454@lid"
     ],
     "prefixos": [
       "!"
@@ -91,8 +77,12 @@
     "minerar_gold": [],
     "ausentes": [
       {
-        "id": "558888831517@s.whatsapp.net",
-        "msg": "morrendo 🤙🏻 se eu não aparecer pd fazer o velório 👍🏻"
+        "id": "555190165074@s.whatsapp.net",
+        "msg": "irei morrer de depressao"
+      },
+      {
+        "id": "559591389063@s.whatsapp.net",
+        "msg": "altísmo"
       }
     ],
     "forca_inc": false,
@@ -124,7 +114,7 @@
     "nsfw": false,
     "isModoCoins": false,
     "antipagamento": true,
-    "antimention": false,
+    "antimention": true,
     "modoia": true,
     "antispam": {
       "active": true,

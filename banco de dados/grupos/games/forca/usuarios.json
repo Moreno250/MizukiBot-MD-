@@ -1,0 +1,39 @@
+[
+  {
+    "id": "554988878284@s.whatsapp.net",
+    "dados": {
+      "acertos": 2,
+      "erros": 0,
+      "corretor": 0,
+      "jogos": 7,
+      "partidas": [
+        {
+          "id": "15122026085034",
+          "letras_acertadas": 3,
+          "letras_erradas": 0
+        },
+        {
+          "id": "15122026091541",
+          "letras_acertadas": 2,
+          "letras_erradas": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "5549933805907@s.whatsapp.net",
+    "dados": {
+      "acertos": 1,
+      "erros": 0,
+      "corretor": 0,
+      "jogos": 3,
+      "partidas": [
+        {
+          "id": "15122026085331",
+          "letras_acertadas": 2,
+          "letras_erradas": 0
+        }
+      ]
+    }
+  }
+]

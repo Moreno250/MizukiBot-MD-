@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://api.orbitalcode.online/api/uploads/486962a4-a704-4be4-8397-c41d27a36508.jpg" width="320" alt="MizukiBot-MD Logo">
+<img src="https://api.orbitalcode.online/api/uploads/23fa32e8-2c73-4c33-a2d2-f571d6c3f967.jpg" width="320" alt="MizukiBot-MD Logo">
 
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=800&color=B084F7&center=true&vCenter=true&width=500&lines=𝐌𝐢𝐳𝐮𝐤𝐢𝐁𝐨𝐭-𝐌𝐃+✿;Baileys+%7C+Node.js+%7C+CJS;%2B950+comandos+e+contando...)](https://git.io/typing-svg)
 
-![Version](https://img.shields.io/badge/vers%C3%A3o-7.0.0--Open--Beta-blueviolet?style=flat-square)
+![Version](https://img.shields.io/badge/vers%C3%A3o-7.0.1--Open--Beta-blueviolet?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open%20Source-✔-brightgreen?style=flat-square)
-![Commands](https://img.shields.io/badge/comandos-%2B967-ff69b4?style=flat-square)
+![Commands](https://img.shields.io/badge/comandos-%2B1k-ff69b4?style=flat-square)
 ![Host](https://img.shields.io/badge/host-Termux-2ea44f?style=flat-square)
 
-Criador: **moreno** — [WhatsApp](https://wa.me/5549988878284)
+Criador: **moreno** — [WhatsApp](https://wa.me/554988878284)
 
 Se o projeto te ajudou de alguma forma, deixa uma ⭐ no repo. Não custa nada pra você e ajuda bastante o projeto a crescer.
 
@@ -21,7 +21,7 @@ Se o projeto te ajudou de alguma forma, deixa uma ⭐ no repo. Não custa nada p
 
 ## ✨ Sobre
 
-**MizukiBot-MD** é meu bot pra WhatsApp feito em cima do **Baileys** (Node.js, CJS), **Open Source** e com mais de **967 comandos** já implementados. Tema todo em cima de lua/anime, com interface decorada e nada de menu genérico igual todo bot por aí.
+**MizukiBot-MD** é meu bot pra WhatsApp feito em cima do **Baileys** (Node.js, CJS), **Open Source** e com mais de **950 comandos** já implementados. Tema todo em cima de lua/anime, com interface decorada e nada de menu genérico igual todo bot por aí.
 
 Roda liso tanto no **Termux** (direto do celular) quanto em host tipo **Pterodactyl**, se você preferir deixar 24h no ar.
 
@@ -55,24 +55,16 @@ pkg install nodejs-lts git ffmpeg -y
 ### 2. Clone o repositório
 
 ```bash
-git clone https://github.com/Moreno250/MizukiBot-MD-
-<<<<<<< HEAD
-=======
-```
-### 4. entre na pasta do bot
-
-```bash
->>>>>>> origin/main
-cd MizukiBot-MD-
+git clone https://github.com/Moreno250/MizukiBot-MD- && cd MizukiBot-MD-
 ```
 
-### 5. Instale os pacotes do bot
+### 3. Instale os pacotes do bot
 
 ```bash
 npm install
 ```
 
-### 6. Configure o bot
+### 4. Configure o bot
 
 Abra `./dono/settings.json` e edite com seus dados:
 
@@ -81,14 +73,15 @@ Abra `./dono/settings.json` e edite com seus dados:
   "prefix": "!",
   "NomeDoBot": "𝐌𝐢𝐳𝐮𝐤𝐢𝐁𝐨𝐭-𝐌𝐃 ✿",
   "NickDono": "moreno dev </>",
-  "numerodono": "5549933805907",
+  "numerodono": "554988878284",
   "nomecanal": ".",
   "newscanal": "000000@g.us",
   "API_KEY_BRONXYS": "MIYUKI_ULT_26@",
   "API_KEY_ZERO": "SANDRO_MD_2005",
   "BronxysSite": "https://api.bronxyshost.com.br",
   "zerosite": "https://zero-two-apis.store",
-  "API_KIMORI_URL": "https://api.orbitalcode.online": "Sua-Key"
+  "API_KIMORI_URL": "https://beta-api.orbitalcode.online",
+  "APIKEY_KIMORI": "Sua-Key"
 }
 ```
 
@@ -108,7 +101,7 @@ Abra `./dono/settings.json` e edite com seus dados:
 
 #### 🔑 Sobre a Kimori API
 
-Boa parte dos comandos do bot (downloads, buscas, ferramentas, etc.) depende da **Kimori API** (`https://api.orbitalcode.online`) pra funcionar. Ela **não é gratuita** — sem a `APIKEY_KIMORI` preenchida com uma chave válida, esses comandos simplesmente não vão rodar.
+Boa parte dos comandos do bot (downloads, buscas, ferramentas, etc.) depende da **Kimori API** (`https://beta-api.orbitalcode.online`) pra funcionar. Ela **não é gratuita** — sem a `APIKEY_KIMORI` preenchida com uma chave válida, esses comandos simplesmente não vão rodar.
 
 Pra adquirir sua key, chama no WhatsApp: **[+55 38 9116-4328](https://wa.me/553891164328)**
 
@@ -139,7 +132,7 @@ Projeto distribuído como **Open Source**. Sinta-se livre para estudar, modifica
 ## 👤 Créditos
 
 **Desenvolvido por:** moreno  
-**WhatsApp:** [+55 49 98887-8284](https://wa.me/5549988878284)
+**WhatsApp:** [+55 49 8887-8284](https://wa.me/554988878284)
 
 <div align="center">
 

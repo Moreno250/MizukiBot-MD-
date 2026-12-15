@@ -41,27 +41,12 @@ b.push(d);
 return b;
 };
 
+// sobe pela OrbitalApis e devolve o link (antes: https://catbox.moe/user/api.php)
 function upload(midia) {
-  return new Promise(async (resolve, reject) => {
-    try {
-      let { ext } = await fromBuffer(midia);
-      let form = new FormData();
-      form.append('reqtype', 'fileupload');
-      form.append('fileToUpload', midia, 'tmp.' + ext);
-
-      await fetch('https://catbox.moe/user/api.php', {
-        method: 'POST',
-        body: form
-      })
-      .then(response => response.text())
-      .then(link => {
-        resolve(link.trim());
-      })
-      .catch(erro => reject(erro));
-    } catch (erro) {
-      return console.log(erro);
-    }
-  });
+  return (async () => {
+    let { ext } = (await fromBuffer(midia)) || { ext: 'bin' };
+    return require('../../orbital.js').orbUpload(midia, 'tmp.' + ext);
+  })();
 }
 
 function convertSticker(base64, author, pack){

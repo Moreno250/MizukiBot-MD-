@@ -31,7 +31,7 @@ const QR_CODE_PATH   = './banco de dados/qrcode';
 const COUNTMSG_PATH  = './banco de dados/countmsg.json';
 const GRUPOS_DIR     = './banco de dados/grupos';
 const SUPORTE_NUM    = '5549933805907';
-const WA_VERSION     = [2, 3000, 1044006379];
+const WA_VERSION     = [2, 3000, 1056616254];
 
 const DDD_MAP = {
   '11': 'São Paulo', '12': 'São Paulo', '13': 'São Paulo', '14': 'São Paulo',
@@ -223,15 +223,35 @@ function telaConectado(conn) {
   const numero = conn.user?.id?.split(':')[0] || '—';
   const nome = conn.user?.name || 'MizukiBot-MD';
 
-  caixa([
-    paint('green', '✔ ') + paint('white', 'Status   ') + paint('gray', '│ ') + paint('cyan', 'Conectado'),
-    paint('green', '✔ ') + paint('white', 'Bot      ') + paint('gray', '│ ') + paint('cyan', nome),
-    paint('green', '✔ ') + paint('white', 'Número   ') + paint('gray', '│ ') + paint('cyan', numero),
-    paint('green', '✔ ') + paint('white', 'Prefixo  ') + paint('gray', '│ ') + paint('cyan', setting.prefix),
-    paint('green', '✔ ') + paint('white', 'Horário  ') + paint('gray', '│ ') + paint('cyan', agora()),
-    paint('green', '✔ ') + paint('white', 'Versão   ') + paint('gray', '│ ') + paint('cyan', WA_VERSION.join('.')),
-  ], { cor: 'magenta', titulo: '✿  M I Z U K I B O T - M D  ✿' });
-  console.log('');
+
+console.log(
+  paint('cyan', 'g i t h u b : ') +
+  paint('blue', 'g i t h u b . c o m / ') +
+  paint('white', 'm o r e n') +
+  paint('cyan', 'o 2 5 0 / m i z u k i b o t - m d -')
+);
+console.log('');
+
+caixa([
+  paint('red', '      ♦ MERRY CHRISTMAS ♦'),
+  paint('yellow', '  ═══════════════════════════'),
+
+  paint('cyan', '❄ ') + paint('white', 'Status   ') + paint('gray', '│ ') + paint('cyan', 'Conectado'),
+  paint('cyan', '❄ ') + paint('white', 'Bot      ') + paint('gray', '│ ') + paint('cyan', nome),
+  paint('cyan', '❄ ') + paint('white', 'Número   ') + paint('gray', '│ ') + paint('cyan', numero),
+  paint('cyan', '❄ ') + paint('white', 'Prefixo  ') + paint('gray', '│ ') + paint('cyan', setting.prefix),
+  paint('cyan', '❄ ') + paint('white', 'Horário  ') + paint('gray', '│ ') + paint('cyan', agora()),
+  paint('cyan', '❄ ') + paint('white', 'Versão   ') + paint('gray', '│ ') + paint('cyan', WA_VERSION.join('.')),
+
+  paint('yellow', '  ═══════════════════════════'),
+  paint('red', '       🎅 HO HO HO! 🎅'),
+  paint('green', '       🎄 NATAL 2026 🎄'),
+  paint('yellow', '       ✨ BOAS FESTAS ✨')
+], {
+  cor: 'yellow',
+  titulo: '🎄 MIZUKI BOT 🎄'
+});
+console.log('');
 }
 
 function telaSuporte() {

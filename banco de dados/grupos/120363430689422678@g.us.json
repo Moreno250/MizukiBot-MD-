@@ -22,11 +22,7 @@
     "registrarFIGUS": false,
     "soadm": false,
     "rg_aluguel": false,
-    "listanegra": [
-      "5511978955355",
-      "558294344900",
-      "5584920051065"
-    ],
+    "listanegra": [],
     "advertir": [],
     "prefixos": [
       "!"

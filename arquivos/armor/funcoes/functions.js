@@ -163,12 +163,13 @@ const getRandom = (ext) => {
   return `${Math.floor(Math.random() * 10000)}${ext}`;
 };
 
-// ===================== BANNERS =====================
-// Banner principal (nome do bot) — gradiente esmeralda/ciano, fonte mais "cheia"
+// ==================== BANNERS ====================
+
+// Banner principal — ciano/branco
 const banner2 = cfonts.render(("MIZUKI"), {
   font: 'block',
   align: 'center',
-  gradient: ['#00ffcc', '#0077ff'],
+  gradient: ['#00ffff', '#ffffff'],
   independentGradient: true,
   transitionGradient: true,
   letterSpacing: 1,
@@ -176,7 +177,7 @@ const banner2 = cfonts.render(("MIZUKI"), {
 });
 
 // Banner secundário (créditos) — gradiente violeta/rosa, fonte console mais fina
-const banner3 = cfonts.render(("Criador: moreno dev\nGithub: github.com/Moreno250/MizukiBot-MD-"), {
+const banner3 = cfonts.render(("Criador: moreno dev"), {
   font: 'console',
   align: 'center',
   gradient: ['#ff00cc', '#7a00ff'],

@@ -23,21 +23,11 @@
     "soadm": false,
     "rg_aluguel": false,
     "listanegra": [
-      "557781423334",
-      "5527981435579",
-      "556593007436",
-      "19709004163",
-      "558598255648",
-      "56959413415",
-      "558386322504",
-      "559591389063",
-      "5521959574541",
-      "5521988763041"
+      "65446929817613@lid",
+      "5517997694150"
     ],
     "advertir": [
-      "153795044610285@lid",
-      "16750926147714@lid",
-      "47799362162867@lid"
+      "153795044610285@lid"
     ],
     "prefixos": [
       "!"
@@ -64,22 +54,6 @@
       {
         "id": "5511970446228@s.whatsapp.net",
         "msg": "ninando"
-      },
-      {
-        "id": "553588008728@s.whatsapp.net",
-        "msg": "sla. Fui me matar ali"
-      },
-      {
-        "id": "558598031118@s.whatsapp.net",
-        "msg": "comendo pudim"
-      },
-      {
-        "id": "558293364824@s.whatsapp.net",
-        "msg": "\"cagando\""
-      },
-      {
-        "id": "556181599707@s.whatsapp.net",
-        "msg": "morta"
       }
     ],
     "forca_inc": false,
@@ -109,25 +83,6 @@
     "level": false,
     "bangp": false,
     "nsfw": false,
-    "isModoCoins": true,
-    "antispam": {
-      "active": true,
-      "figu": {
-        "limite": 4,
-        "tempo": 10
-      },
-      "texto": {
-        "limite": 8,
-        "tempo": 8
-      },
-      "foto": {
-        "limite": 4,
-        "tempo": 10
-      },
-      "video": {
-        "limite": 3,
-        "tempo": 15
-      }
-    }
+    "isModoCoins": true
   }
 ]
