@@ -103,8 +103,6 @@ Abra `./dono/settings.json` e edite com seus dados:
 
 Boa parte dos comandos do bot (downloads, buscas, ferramentas, etc.) depende da [API OrbitalCode](https://api.orbitalcode.online) para funcionar. Ela **não é gratuita** — sem a `APIKEY_KIMORI` preenchida com uma chave válida, esses comandos simplesmente não vão rodar.
 
-Pra adquirir sua key, chama no WhatsApp: **[+55 38 9116-4328](https://wa.me/553891164328)**
-
 ### 5. Inicie o bot
 
 ```bash
