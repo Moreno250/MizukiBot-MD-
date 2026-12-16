@@ -99,9 +99,9 @@ Abra `./dono/settings.json` e edite com seus dados:
 
 > ⚠️ **Nunca suba esse arquivo público num repositório** com suas chaves reais preenchidas. Se for postar em algum lugar, use placeholder tipo `"Sua-Key"`.
 
-#### 🔑 Sobre a Kimori API
+#### 🔑 Sobre a OrbitalCode API
 
-Boa parte dos comandos do bot (downloads, buscas, ferramentas, etc.) depende da **Kimori API** (`https://beta-api.orbitalcode.online`) pra funcionar. Ela **não é gratuita** — sem a `APIKEY_KIMORI` preenchida com uma chave válida, esses comandos simplesmente não vão rodar.
+Boa parte dos comandos do bot (downloads, buscas, ferramentas, etc.) depende da [API OrbitalCode](https://api.orbitalcode.online) para funcionar. Ela **não é gratuita** — sem a `APIKEY_KIMORI` preenchida com uma chave válida, esses comandos simplesmente não vão rodar.
 
 Pra adquirir sua key, chama no WhatsApp: **[+55 38 9116-4328](https://wa.me/553891164328)**
 
